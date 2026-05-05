@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+  width: 90%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+body {
+    background:  linear-gradient(180deg, #0f3d5e, #0a2540);
+    color: white;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+.inicial h2{
+    margin: 1.25rem;
+}
+.foto {
+    background: #f1f5f9;
+    border-radius: 0.9375rem;
+    padding: 0.9375rem;
+    width: 90%;
+    max-width: 21.875rem;
+    margin: auto;
+    box-shadow: 0 0.625rem 1.875rem rgba(0,0,0,0.2);
+}
+.foto img {
+    width: 18.75rem;
+    border-radius: 0.9375rem;
+}
+.foto p {
+    color: #1e293b;
+    margin-top: 0.625rem;
+}
+.contador {
+    background: #0f3d5e;
+    padding: 1.25rem;
+    border-radius: 1.25rem;
+    width: 90%;
+    max-width: 21.875rem;
+    margin: 1.25rem auto;
+}
+.contador h2 {
+  color: white;
+  margin-bottom: 0.9375rem;
+}
+
+.tempo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tempo div {
+  background: #0a2540;
+  padding: 0.625rem;
+  border-radius: 0.75rem;
+  width: 22%;
+  text-align: center;
+}
+
+.tempo span {
+  font-size: 1.25rem;
+  color: white;
+  font-weight: bold;
+}
+
+.tempo p {
+  color: #94a3b8;
+  font-size: 0.6875rem;
+  margin: 0;
+  text-align: center;
+}
+.quando h2{
+    background: #0a2540;
+    padding: 0.3125rem;
+    border-radius: 0.75rem;
+    width: 22%;
+    margin: auto;
+    margin-bottom: 0.9375rem;
+}
+.quando p {
+    padding-bottom: 0.9375rem;
+}
+.onde h2{
+    background: #0a2540;
+    padding: 0.3125rem;
+    border-radius: 0.75rem;
+    width: 22%;
+    margin: auto;
+    margin-bottom: 0.625rem;
+    margin-top: 0.9375rem;
+}
+.onde p {
+    padding-bottom: 0.3125rem;
+}
+.mapa {
+    padding: 0.3125rem;
+    border-radius: 0.9375rem;
+}
+hr {
+  border: none;
+  height: 0.125rem;
+  background: #f1f5f9;
+  width: 22%;
+  margin: auto;
+  border-radius: 0.625rem;
+  margin-top: 0.9375rem;
+}
+.atencao h2{
+    padding: 0.3125rem;
+    border-radius: 0.75rem;
+    width: 22%;
+    margin: auto;
+    margin-bottom: 0.625rem;
+    margin-top: 3.125rem;
+}
+.atencao p {
+    margin-bottom: 3.125rem;
+}
+.present {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.present h2 {
+    padding-top: 0.625rem;
+}
+.present button {
+    margin: 0.625rem;
+}
+.present div{
+    background: #0f3d5e;
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 0.9375rem;
+    padding: 20px;
+}
+input {
+    width: 70%;
+    padding: 0.6rem;
+    border: 0.125rem solid #0a2540;
+    outline: none;
+    border-radius: 0.9375rem;
+    background-color: #f1f5f9;
+}
+button {
+    background-color: #0a2540;
+    border: none;
+    padding: 0.8rem;
+    color: #f1f5f9;
+    border-radius: 0.9375rem;
+    cursor: pointer;
+}
+.sugest h2{
+    margin-top: 3.125rem;
+    margin-bottom: 0.9375rem;
+}
+.sugest img {
+    border-radius: 0.9375rem;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+.quando h2,
+.onde h2,
+.atencao h2 {
+    background: #0a2540;
+    padding: 8px 16px;
+    border-radius: 12px;
+    display: inline-block;
+    width: auto;
+}

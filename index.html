@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="inicial">
+            <h2>venha comemorar comigo este dia!</h2>
+            <div class="foto">
+                <img id="imgs" src="">
+                <p><strong>(15-7 / 2) ^ 4 anos</strong> </p>
+            </div>
+        </div>
+        <div class="contador">
+
+            <h2>Contagem Regressiva 🎉</h2>
+
+            <div class="tempo">
+
+                <div><span id="dias">0</span><p>Dias</p></div>
+                <div><span id="horas">0</span><p>Horas</p></div>
+                <div><span id="minutos">0</span><p>Minutos</p></div>
+                <div><span id="segundos" class="s">0</span><p>Segundos</p></div>
+            </div>
+        </div>
+        <section class="quando" class="container"> <!--Quando-->
+            <h2>Quando?⏰</h2> 
+            <p>Data: 17 de Maio</p> 
+            <div class="hora"><p>Hora: 11:00</p></div>
+        </section>
+        <hr>
+        <section class="onde" class="container"> <!--Onde-->
+            <h2>Onde? 📍</h2> 
+            <p>Portal Vale das Pérolas <br> R. Joaquim Inácio Valente, n° 135 - Jardim Bela Vista, Sumaré - SP</p>
+        </section>
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1838.9133028239905!2d-47.257442!3d-22.808888000000003!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8bd52f935468f%3A0x3e6cb6c57498bf23!2sPortal%20Vale%20das%20P%C3%A9rolas!5e0!3m2!1spt-BR!2sbr!4v1777936473081!5m2!1spt-BR!2sbr" width="300" height="225" style="border-radius:15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            box-shadow:"0 10px 30px rgba(0,0,0,0.2)";></iframe>
+        </div>
+        <div class="atencao">
+            <h2>Importante ⚠</h2>
+            <p>Confirmar presença até o dia 13 de maio!</p>
+        </div>
+        <section class="container"> <!--Presença-->
+            <div class="present">
+                <div>
+                <h2>Confirme sua presença:</h2>
+                <label for="nome">Nome completo:</label> <br>
+                <input type="text" id="nome" name="nome" placeholder="Digite aqui..."> <br>
+                <label for="rg">RG:</label> <br>
+                <input type="text" id="rg" name="rg" placeholder="00.000.000-0"> <br>
+                <button id="enviar">Enviar</button>
+                </div>
+            </div>
+        </section>
+        <section class="container">
+            <div class="sugest"><!--Sugestão de presentes-->
+                <h2>Sugestões de presentes</h2>
+                <div class="images">
+                    <img id="img" width="400">
+                </div>
+            </div>
+        </section>
+        <script src="img.js"></script>
+        <script src="contador.js"></script>
+        <script src="imgs.js"></script>
+    </main>
+    <footer>
+        <p>&copy Vitor Wilkes. All rights reserved.</p>
+    </footer>
+    <script src="botão.js"></script>
+</body>
+</html>
